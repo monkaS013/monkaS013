@@ -1,6 +1,6 @@
 # Hi, I'm Vinicius Morais
 
-AI & Automation Engineer. I'm an electrical engineer who moved into data and AI. The things I build end up in production. One of them is an internal HR platform that a whole company uses every day. Right now I'm building a microgrid simulator checked number by number against a commercial engineering tool.
+AI & Automation Engineer. I'm an electrical engineer who moved into data and AI. The things I build end up in production. One of them is an internal HR platform that a whole company uses every day. Right now I'm building two engineering simulators, for microgrids and for solar plants, each checked number by number against the commercial tool it replaces.
 
 *Engenheiro de dados & IA. Construo sistemas de IA e automação que chegam a produção.*
 
